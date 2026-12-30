@@ -1,14 +1,14 @@
 class QuasarTerminal < Formula
   desc "Native Rust SSH/SFTP, RDP, VNC workspace with file manager, editor, and MCP"
   homepage "https://github.com/qzartec/quasar"
-  version "6.44.0"
+  version "6.45.0"
   license "Apache-2.0"
 
   on_linux do
     on_intel do
-      url "https://github.com/qzartec/quasar/releases/download/v6.44.0-1.fc45/QUASAR-Terminal-6.44.0-x86_64.AppImage",
+      url "https://github.com/qzartec/quasar/releases/download/v6.45.0-1.fc45/QUASAR-Terminal-6.45.0-x86_64.AppImage",
           using: :nounzip
-      sha256 "4e809becaa662af200e6a57de2b36fb08f6a981b67a541c7fc1855618ab7b246"
+      sha256 "6850011fe118e63c691e210684d177f0505006d0c8b52b2a179df054320eb8cf"
     end
   end
 
